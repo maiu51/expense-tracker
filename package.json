@@ -1,0 +1,20 @@
+{
+  "name": "expense-tracker",
+  "version": "1.0.0",
+  "description": "A fast, reliable, and private application for tracking personal expenses. Optimized for the Israeli market with native ILS (₪) support.",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'Start frontend: cd client && npm run dev' && echo 'Start backend: cd server && npm run dev'"
+  },
+  "keywords": [
+    "expense-tracker",
+    "personal-finance",
+    "react",
+    "typescript",
+    "express",
+    "prisma"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+

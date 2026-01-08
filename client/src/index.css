@@ -1,0 +1,7 @@
+/**
+ * Import global styles
+ * Order matters: variables first, then global styles
+ */
+
+@import './styles/variables.css';
+@import './styles/global.css';
